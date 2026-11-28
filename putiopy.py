@@ -228,7 +228,7 @@ class Client(object):
             headers=headers,
             allow_redirects=allow_redirects,
             stream=stream,
-            timeout=self.timeout,
+            timeout=timeout,
         )
         logger.debug("response: %s", response)
         if raw:
