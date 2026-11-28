@@ -1,7 +1,7 @@
 [project]
 name = "putio.py"
 description = "Python client for put.io API v2"
-version = "8.8.0"
+version = "8.9.0"
 authors = [
     {name = "Cenk Altı", email = "cenkalti@gmail.com"},
 ]
